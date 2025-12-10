@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/feranmiadejumo7-cpu/E-book-website/static/css/main.484d117e.css",
+    "main.js": "/feranmiadejumo7-cpu/E-book-website/static/js/main.56970840.js",
+    "index.html": "/feranmiadejumo7-cpu/E-book-website/index.html",
+    "main.484d117e.css.map": "/feranmiadejumo7-cpu/E-book-website/static/css/main.484d117e.css.map",
+    "main.56970840.js.map": "/feranmiadejumo7-cpu/E-book-website/static/js/main.56970840.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.484d117e.css",
+    "static/js/main.56970840.js"
+  ]
+}
